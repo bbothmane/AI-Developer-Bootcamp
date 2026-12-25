@@ -1,0 +1,23 @@
+The product is a website that sells photo books adressed to blind children with folded hardback images and
+songs and music cartoons of the nostalgic childhood cartoons( Captain Tsubasa-Kaptin Majid, Grendizer, ...)
+Each book has a set of cartoons personnages(that fold and unfold like japanese Origamis), so there will be various versions of this books,
+and the child will have the choice to choose which anime song he loves and wants to listen to, with buttons play/pause and stop.
+The song switches automatically when the page is turned.
+The book contains a set of photos that are fold when the book is closed, but stand up when the concerned page
+is opened. For each page, there the corresponding brail code to read the lyrics, and automaticly
+the song is played. Each photo has shapes of the personnage, so the child can sense it with his hands.
+To edit this book, I use these technologies: Google images to find copyleft images, canva for photo editing,
+and ChatGPT to generate new modern photos. I mean the characters will appear driving new cars
+that did not existed in the 80's, or taking a selfies, or using a tablet, ...etc
+The strengh of this product is that it makes the child feel the nostalgies of previous generatios,
+and imagine and have ideas about how looked like the personnages of cartoons in the 80's.
+The halucinations seem legit and correct, they are prevented by reducing the temperature of the LLM
+and improving the prompt. High temperature means more hallucinations.
+improve prompts(context prompts) by including examples of correct questions and answers,
+ask the AI to critic my prompts, ask for specific sources
+go in prompting step by step, use of grounding which is attributing the generated output to a specific prompt.
+Use emotions prompts, since the product is nostalgic to childhood.
+For PII, the site must control the path of these informations, use of Multi-Steps-Authentification for example for payments.
+Also, the use of SSL/SSH/HTTPS/TLS, secured connections, protection from SQL injection, anti-fishing, "I am not a Robot" verifications,
+anti-spam plugins. To avoid SQL injections, it is recommended to use parameterized queries, the use of saved procedures,
+disable services that are not needed, scan vulnerabilities and correct them continuously and install ad hoc updates.
