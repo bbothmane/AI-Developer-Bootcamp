@@ -1,0 +1,23 @@
+git config --global user.name "User Name"
+git config --global user.email "user.email@example.com"
+git config --global init.defaultBranch main
+mkdir learn_git
+cd ../learn_git
+touch third.txt
+git init
+git add third.txt
+git add .
+git commit -m “adding third.txt”
+git log
+touch fourth.txt
+git add .	
+git add fourth.txt
+git commit -m “adding fourth.txt”
+mkdir ../learn-git-checkpoint
+cd ../learn-git-checkpoint
+git init
+git remote add ../learn-git-checkpoint
+git push origin ../learn_git
+git push ./learn-git-checkpoint
+git log
+git status
